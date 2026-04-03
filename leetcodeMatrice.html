@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeetMetric</title>
+    <link rel="stylesheet" href="leetcodeMatrice.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>LeetMetric</h1>
+
+        <div class="user-container">
+            <p>Enter your username here</p>
+            <div class="user-input-container">
+                <input type="text" id="user-input" placeholder="Enter your username here">
+                <button id="search-btn">Search</button>
+            </div>
+        </div>
+
+        <div class="stats-container">
+           <div class="progress">
+  <div class="progress-item">
+    <div class="combined-progress circle">
+      <!-- The segments will be created with CSS -->
+      <div class="circle-content">
+        <div class="total-count">
+          <span id="total-solved">0</span>/<span id="total-questions">0</span>
+        </div>
+        <div class="difficulty-counts">
+          <div class="difficulty-item">
+            <span class="dot easy-dot"></span>
+            <span id="easy-label">0/0</span>
+          </div>
+          <div class="difficulty-item">
+            <span class="dot medium-dot"></span>
+            <span id="medium-label">0/0</span>
+          </div>
+          <div class="difficulty-item">
+            <span class="dot hard-dot"></span>
+            <span id="hard-label">0/0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+           <div class="stats-cards">
+                <!-- Cards will be populated here from JavaScript -->
+           </div>
+        </div>
+    </div>
+
+    <script src="leetcodeMatrice.js"></script>
+</body>
+</html>
